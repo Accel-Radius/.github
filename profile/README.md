@@ -22,7 +22,7 @@ Dengan Accel Radius, Anda tidak perlu lagi mengelola data di spreadsheet terpisa
 - **Operasi & administrasi** — catatan aktivitas, pekerjaan latar belakang, manajemen pengguna, pengaturan tampilan, dan lisensi.
 - **Portal klien** — portal mandiri untuk cek tagihan, bayar, dan buat tiket.
 
-Lihat repositori rilis dan panduan instalasi di [**Accel-Radius/radius**](../radius).
+Lihat repositori rilis dan panduan instalasi di [**Accel-Radius/radius**](https://github.com/Accel-Radius/radius).
 
 ---
 
